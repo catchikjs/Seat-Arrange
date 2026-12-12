@@ -1,6 +1,10 @@
 import './style.css'
+import './embed.css'
 import { planTableVisits, sampleMovement } from './seat-animation.js'
 import { startSuspense, playFinale, stopSound, setSoundEnabled } from './sound.js'
+
+// The class dashboard supplies the page title; keep the standalone app unchanged.
+document.body.classList.toggle('embedded', new URLSearchParams(location.search).get('embed') === '1')
 
 const $ = (selector) => document.querySelector(selector)
 const STORAGE_KEY = 'jarisup-classroom-v1'
@@ -492,3 +496,4 @@ document.addEventListener('keydown', e => {
   if (!busy) renderRoom()
 })
 update()
+

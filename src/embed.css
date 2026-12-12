@@ -1,0 +1,25 @@
+/* Compact tools-first layout when opened inside the class dashboard. */
+.embedded .topbar,
+.embedded .sidebar-heading,
+.embedded .page-heading > div:first-child { display: none; }
+.embedded .workspace { max-width: none; min-height: 100dvh; }
+.embedded .sidebar { padding: 20px; gap: 20px; }
+.embedded .main-panel { padding: 18px 20px 0; }
+.embedded .page-heading { justify-content: flex-end; margin-bottom: 12px; }
+.embedded .page-actions { flex-direction: row; align-items: center; }
+.embedded .page-actions .button { font-size: 13px; padding: 10px 14px; min-height: 44px; }
+.embedded .toolbar { gap: 12px; margin-bottom: 14px; }
+.embedded .toolbar-actions .button { min-height: 44px; }
+.embedded .sidebar-note { display: none; }
+.embedded .roster { max-height: 340px; }
+@media screen and (max-width: 850px) {
+  .embedded .main-panel { padding: 14px 12px 0; }
+  .embedded .sidebar { padding: 20px 16px; }
+}
+@media screen {
+  .embedded.presentation-mode .main-panel { padding: 16px 24px; }
+}
+@media print {
+  .embedded .main-panel { padding: 0; }
+  .embedded .workspace { min-height: 0; }
+}
